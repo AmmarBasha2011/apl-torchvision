@@ -1,18 +1,19 @@
 {
-  "name": "torchvision",
-  "version": "1.0.0",
-  "title": "مكتبة torchvision للغة APL",
-  "description": "الرؤية الحاسوبية في PyTorch. كلمات عربية للغة APL تلف حزمة torchvision.",
-  "entry": "torchvision_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "torchvision"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "torchvision"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-torchvision"
+ "name": "torchvision",
+ "version": "1.0.0",
+ "title": "مكتبة torchvision للغة APL",
+ "description": "الرؤية الحاسوبية في PyTorch. كلمات عربية للغة APL تلف حزمة torchvision.",
+ "entry": "torchvision_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "torchvision"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "torchvision"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-torchvision",
+ "package": "torchvision"
 }
